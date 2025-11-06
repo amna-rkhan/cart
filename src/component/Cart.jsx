@@ -1,15 +1,15 @@
 import React, { useState } from "react";
 
 const CartItem = ({ id, name, price, onRemove }) => {
-  const [qty, setQty] = useState(1);
+  const [item, setItems] = useState(1);
 
-  const inc = () => setQty((q) => q + 1);
-  const dec = () => setQty((q) => Math.max(0, q - 1));
+  const inc = () => setItems((q) => q + 1);
+  const dec = () => setItems((q) =>  q - 1);
 
   return (
     <div style={{ border: "1px solid #ccc", padding: 8, marginBottom: 8 }}>
-      <div><strong>{name}</strong></div>
-      <div>Price: ₹{price}</div>
+      <div>Item:{name}</div>
+      <div>Price: {price}</div>
       <div style={{ marginTop: 6 }}>
         Qty:
         <button onClick={dec} style={{ marginLeft: 8 }}>-</button>
