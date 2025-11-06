@@ -1,4 +1,4 @@
-import React from "react";
+import React, {useState} from "react";
 import "./App.css";
 import Colorbox from "./component/Colorbox.jsx";
 import Cart from "./component/Cart.jsx";
