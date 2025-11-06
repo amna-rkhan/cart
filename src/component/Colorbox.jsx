@@ -4,7 +4,7 @@ const [color,setcolor]= useState("red");
 
 const boxstyle={
     height:"100px",
-    width:"100px",
+    width:"500px",
     backgroundColor:color,
 }
 
