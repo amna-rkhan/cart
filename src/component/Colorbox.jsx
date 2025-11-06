@@ -14,7 +14,7 @@ return(
     <>
     <div>
     <h2> color</h2>
-      <input type="color" value={color} onChange={(e) => setcolor(e.target.value)} />
+      <input type="color"placeholder="enter color" value={color} onChange={(e) => setcolor(e.target.value)} />
       <div style={{ width: 500, height: 500, background: color, marginTop: 10 ,border:2}} />
     </div>
         </>
