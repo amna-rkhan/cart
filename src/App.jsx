@@ -1,7 +1,6 @@
 import React from "react";
 import "./App.css";
-// import Temperature from "./component/Temperature";
-import Colorbox from "./component/Colorbox";
+import Colorbox from "./component/Colorbox.jsx";
 function App() {
   return (
     <>
