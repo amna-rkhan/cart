@@ -1,9 +1,10 @@
 import React,{useState} from "react";
 const Cart=()=>{
-const []
-
+const [ items,setItems]= useState([Quantity=0]);
 return(
     <>
+    <h1> My Cart Items: {items.Quantity}
+    </h1>
     
     </>
 )
