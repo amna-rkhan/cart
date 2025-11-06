@@ -1,20 +1,26 @@
 import React,{useState} from "react";
-const Cart=()=>{
-  const [items, setItems] = useState([
-    { id: 1, name: "Apple", price: 10 },
-    { id: 2, name: "Banana", price: 5 },
-    { id: 3, name: "Orange", price: 8 },
-  ]);
-  const removeItem = (id) => {
-    setItems((prev) => prev.filter((it) => it.id !== id));
-  };
+const Cart=({name,price})=>{
+  const [items, setItems] = useState(1);
+  const inc = () => setQty((q) => q + 1);
+  const dec = () => setQty((q) => Math.max(0, q - 1));
 return(
-    <>
-    <h1> My Cart Items: 
-    </h1>
-       <Cart items={items} onRemove={removeItem} />
+    <> 
+    <div style={{ border: "1px solid #ccc", padding: 8, marginBottom: 8 }}>
+      <div><strong>{name}</strong></div>
+      <div>Price: ₹{price}</div>
+      <div style={{ marginTop: 6 }}>
+        Qty:
+        <button onClick={dec} style={{ marginLeft: 8 }}>-</button>
+        <span style={{ margin: "0 8px" }}>{qty}</span>
+        <button onClick={inc}>+</button>
+      </div>
+      <div style={{ marginTop: 6 }}>Total: ₹{(price * qty).toFixed(2)}</div>
+      <button onClick={() => onRemove(id)} style={{ marginTop: 8 }}>Remove</button>
+    </div>
     </>
 )
 
 }
 export default Cart;
+
+
