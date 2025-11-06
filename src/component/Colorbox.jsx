@@ -1,12 +1,11 @@
-import React from "react";
-import { useState } from "react";
+import React,{ useState } from "react";
 const Colorbox=()=>{
-const colors=[color,setcolor]= usestate(defaultcolor);
+const [color,setcolor]= useState("red");
 
 const boxstyle={
     height:"100px",
     width:"100px",
-    backgroundColor:colors,
+    backgroundColor:color,
 }
 
 
@@ -14,8 +13,8 @@ return(
     <>
     <div>
     <h2> color</h2>
-    <button onClick={(e)=>setcolor(e.target.value)}>click to change color</button>
-    <input type="color" value={colors} onChange={(e)=>setcolor(e.target.value)}/>
+      <input type="color" value={color} onChange={(e) => setColor(e.target.value)} />
+      <div style={{ width: 200, height: 100, background: color, marginTop: 10 }} />
     </div>
         </>
 )
