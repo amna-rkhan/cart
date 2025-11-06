@@ -1,6 +1,6 @@
 import React,{ useState } from "react";
 const Colorbox=()=>{
-const [color,setcolor]= useState("red");
+const [color,setcolor]= useState("black");
 return(
     <>
     <div>
