@@ -13,10 +13,10 @@ const CartItem = ({ id, name, price, onRemove }) => {
       <div style={{ marginTop: 6 }}>
         Qty:
         <button onClick={dec} style={{ marginLeft: 8 }}>-</button>
-        <span style={{ margin: "0 8px" }}>{qty}</span>
+        <span style={{ margin: "0 8px" }}>{item}</span>
         <button onClick={inc}>+</button>
       </div>
-      <div style={{ marginTop: 6 }}>Total: ₹{(price * qty).toFixed(2)}</div>
+      <div style={{ marginTop: 6 }}>Total: ₹{(price * item).toFixed(2)}</div>
       <button onClick={() => onRemove(id)} style={{ marginTop: 8 }}>Remove</button>
     </div>
   );
