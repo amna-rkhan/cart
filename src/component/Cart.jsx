@@ -1,5 +1,6 @@
 import React, { useState } from "react";
-
+import Color from './Colorbox.jsx';
+import Colorbox from "./Colorbox.jsx";
 const CartItem = ({ id, name, price, onRemove }) => {
   const [item, setItems] = useState(1);
 
@@ -19,10 +20,18 @@ const CartItem = ({ id, name, price, onRemove }) => {
       </div>
       <div style={{ marginTop: 6 }}>Total: ₹{(price * item).toFixed(2)}</div>
       <button onClick={() => onRemove(id)} style={{ marginTop: 8 }}>Remove</button>
+      <button onClick={() => check(id)} style={{ marginTop: 8 }}>Cart</button>
     </div>
   );
 };
+const Checkout =({ item = [], check= () => {}}) => {
+return(
+  <div>
+<Colorbox />
+  </div>
+)
 
+}
 const Cart = ({ items = [], onRemove = () => {} }) => {
   return (
     <div>
