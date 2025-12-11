@@ -9,7 +9,7 @@ const CartItem = ({ id, name, price, onRemove }) => {
 
   return (
     <div style={{ border: "1px solid #ccc", padding: 8, marginBottom: 8 }}>
-      <div>Item:{name}</div>
+      <div>{name}</div>
       <div>Price: {price}</div>
      
       <div style={{ marginTop: 6 }}>
@@ -20,14 +20,14 @@ const CartItem = ({ id, name, price, onRemove }) => {
       </div>
       <div style={{ marginTop: 6 }}>Total: ₹{(price * item).toFixed(2)}</div>
       <button onClick={() => onRemove(id)} style={{ marginTop: 8 }}>Remove</button>
-      <button onClick={() => check(id)} style={{ marginTop: 8 }}>Cart</button>
+      <button onClick={() => Check(id)} style={{ marginTop: 8 }}>Cart</button>
     </div>
   );
 };
 const Checkout =({ item = [], check= () => {}}) => {
 return(
   <div>
-<Colorbox />
+  <Colorbox />
   </div>
 )
 
